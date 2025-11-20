@@ -1,0 +1,68 @@
+/* Center alignment */
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+/* Main card */
+.gym-card {
+  width: 350px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+  transition: 0.3s ease;
+}
+
+.gym-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Card image */
+.card-img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+/* Content area */
+.card-body {
+  padding: 20px 22px;
+}
+
+/* Title style */
+.card-body h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1c1c1c;
+  margin-bottom: 6px;
+}
+
+/* Subtitle */
+.card-body p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5em;
+  margin-bottom: 18px;
+}
+
+/* Button */
+.btn {
+  background: #1a73e8;
+  border: none;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0c5fd4;
+  transform: scale(1.05);
+}
